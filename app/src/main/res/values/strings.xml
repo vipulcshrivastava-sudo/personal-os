@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PersonalOS</string>
+    <string name="widget_checklist_name">PersonalOS Checklist</string>
+    <string name="widget_checklist_desc">Interactive daily checklist synced with Daily Win %.</string>
+    <string name="widget_graph_name">PersonalOS Live Graph &amp; Streak</string>
+    <string name="widget_graph_desc">Weekly weight trajectory sparkline, steps, mood, Win %, and streak.</string>
+</resources>

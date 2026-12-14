@@ -1,0 +1,6 @@
+{
+  "name": "PersonalOS",
+  "description": "Obsidian dark-mode, offline-first personal operating system for fitness cut tracking, progressive overload, B2B SDR outreach, and day-wise affirmations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

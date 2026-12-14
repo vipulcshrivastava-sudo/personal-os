@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_checklist_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:id="@+id/tv_widget_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="PersonalOS · Today"
+            android:textColor="#F0F6FC"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_widget_win"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/widget_badge_bg"
+            android:paddingLeft="8dp"
+            android:paddingTop="3dp"
+            android:paddingRight="8dp"
+            android:paddingBottom="3dp"
+            android:text="0% WIN"
+            android:textColor="#00E676"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/row_affirmation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/widget_row_bg"
+        android:padding="8dp"
+        android:text="○  Affirmation Read"
+        android:textColor="#F0F6FC"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/row_gym_steps"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/widget_row_bg"
+        android:padding="8dp"
+        android:text="○  Gym / 10k Steps Goal"
+        android:textColor="#F0F6FC"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/row_diet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/widget_row_bg"
+        android:padding="8dp"
+        android:text="○  1,700 kcal Clean Diet"
+        android:textColor="#F0F6FC"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/row_prep_focus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/widget_row_bg"
+        android:padding="8dp"
+        android:text="○  Prep &amp; No-Shorts Focus"
+        android:textColor="#F0F6FC"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/row_minoxidil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/widget_row_bg"
+        android:padding="8dp"
+        android:text="○  Minoxidil AM &amp; PM"
+        android:textColor="#F0F6FC"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/row_creatine_water"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/widget_row_bg"
+        android:padding="8dp"
+        android:text="○  Creatine 2.5g &amp; 3.5L Water"
+        android:textColor="#F0F6FC"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/row_derma_roller"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/widget_row_bg"
+        android:padding="8dp"
+        android:text="○  Derma Roller Session"
+        android:textColor="#F0F6FC"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+</LinearLayout>
